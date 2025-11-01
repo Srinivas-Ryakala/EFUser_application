@@ -1,0 +1,15 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "Constr": "Server=COGNINE-L93\\SQLEXPRESS;Initial Catalog=Pghostel123;Integrated Security=True; TrustServerCertificate=True;"
+
+
+  }
+
+}

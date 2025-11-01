@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{738E16BC-97ED-4EDA-A77E-0070127A4651}|UserApplication.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\userapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{738E16BC-97ED-4EDA-A77E-0070127A4651}|UserApplication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{738E16BC-97ED-4EDA-A77E-0070127A4651}|UserApplication.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\userapplication\\userui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{738E16BC-97ED-4EDA-A77E-0070127A4651}|UserApplication.csproj|solutionrelative:userui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3AE49C-733A-4CCF-B535-E97C1FD76723}|..\\Business\\Business.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\business\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3AE49C-733A-4CCF-B535-E97C1FD76723}|..\\Business\\Business.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\business\\validations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{738E16BC-97ED-4EDA-A77E-0070127A4651}|UserApplication.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\userapplication\\userapplication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{738E16BC-97ED-4EDA-A77E-0070127A4651}|UserApplication.csproj|solutionrelative:userapplication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752C0600-FCCD-482D-8C38-F0606C4FFB75}|..\\Models\\Models.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5067A486-0A48-4C79-B2C7-A2E77782FCAB}|..\\UserRepository\\Data.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\userrepository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5067A486-0A48-4C79-B2C7-A2E77782FCAB}|..\\UserRepository\\Data.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\userrepository\\userdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752C0600-FCCD-482D-8C38-F0606C4FFB75}|..\\Models\\Models.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5067A486-0A48-4C79-B2C7-A2E77782FCAB}|..\\UserRepository\\Data.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\userrepository\\migrations\\20251030115901_addednewfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5067A486-0A48-4C79-B2C7-A2E77782FCAB}|..\\UserRepository\\Data.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\userrepository\\data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3AE49C-733A-4CCF-B535-E97C1FD76723}|..\\Business\\Business.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\business\\business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{738E16BC-97ED-4EDA-A77E-0070127A4651}|UserApplication.csproj|c:\\users\\srinivas ryakala\\desktop\\dotnetcodes\\userapplication\\userapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{738E16BC-97ED-4EDA-A77E-0070127A4651}|UserApplication.csproj|solutionrelative:userapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserApplication",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\UserApplication.csproj",
+              "RelativeDocumentMoniker": "UserApplication.csproj",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\UserApplication.csproj",
+              "RelativeToolTip": "UserApplication.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T12:28:54.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Models.csproj",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Models\\Models.csproj",
+              "RelativeDocumentMoniker": "..\\Models\\Models.csproj",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Models\\Models.csproj",
+              "RelativeToolTip": "..\\Models\\Models.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T05:37:09.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251030115901_AddedNewFields.cs",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserRepository\\Migrations\\20251030115901_AddedNewFields.cs",
+              "RelativeDocumentMoniker": "..\\UserRepository\\Migrations\\20251030115901_AddedNewFields.cs",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserRepository\\Migrations\\20251030115901_AddedNewFields.cs",
+              "RelativeToolTip": "..\\UserRepository\\Migrations\\20251030115901_AddedNewFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T11:59:01.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Data.csproj",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserRepository\\Data.csproj",
+              "RelativeDocumentMoniker": "..\\UserRepository\\Data.csproj",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserRepository\\Data.csproj",
+              "RelativeToolTip": "..\\UserRepository\\Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T11:15:35.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserdbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserRepository\\UserdbContext.cs",
+              "RelativeDocumentMoniker": "..\\UserRepository\\UserdbContext.cs",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserRepository\\UserdbContext.cs",
+              "RelativeToolTip": "..\\UserRepository\\UserdbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:25:44.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Business.csproj",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Business\\Business.csproj",
+              "RelativeDocumentMoniker": "..\\Business\\Business.csproj",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Business\\Business.csproj",
+              "RelativeToolTip": "..\\Business\\Business.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T09:07:39.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserUI.cs",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\UserUI.cs",
+              "RelativeDocumentMoniker": "UserUI.cs",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\UserUI.cs",
+              "RelativeToolTip": "UserUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:03:24.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Validations.cs",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Business\\Validations.cs",
+              "RelativeDocumentMoniker": "..\\Business\\Validations.cs",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Business\\Validations.cs",
+              "RelativeToolTip": "..\\Business\\Validations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:23:22.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserApplication.csproj",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\UserApplication.csproj",
+              "RelativeDocumentMoniker": "UserApplication.csproj",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\UserApplication.csproj",
+              "RelativeToolTip": "UserApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T04:35:41.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Business\\UserService.cs",
+              "RelativeDocumentMoniker": "..\\Business\\UserService.cs",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Business\\UserService.cs",
+              "RelativeToolTip": "..\\Business\\UserService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAYwEwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T04:32:14.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserRepository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "..\\UserRepository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserRepository\\UserRepository.cs",
+              "RelativeToolTip": "..\\UserRepository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T04:31:38.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Models\\User.cs",
+              "RelativeDocumentMoniker": "..\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\Models\\User.cs",
+              "RelativeToolTip": "..\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T04:31:02.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Srinivas Ryakala\\Desktop\\dotnetcodes\\UserApplication\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T04:30:01.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
